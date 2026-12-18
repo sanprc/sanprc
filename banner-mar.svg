@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="playa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe9f5"/>
+      <stop offset="0.42" stop-color="#a8dbe8"/>
+      <stop offset="0.52" stop-color="#7cc7d6"/>
+      <stop offset="0.68" stop-color="#b9e2e3"/>
+      <stop offset="0.78" stop-color="#efe6d2"/>
+      <stop offset="1" stop-color="#e8d9bb"/>
+    </linearGradient>
+    <linearGradient id="luz" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.45"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
+    <clipPath id="r"><rect width="1200" height="300" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="300" fill="url(#playa)"/>
+    <rect width="1200" height="300" fill="url(#luz)"/>
+    <ellipse cx="600" cy="150" rx="460" ry="80" fill="#ffffff" opacity="0.35" filter="url(#blur)"/>
+  </g>
+  <text x="600" y="152" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="66" fill="#0f3d52" letter-spacing="1">Sandra Piscoya</text>
+  <text x="600" y="196" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" letter-spacing="5" fill="#2c5f74">INGENIERÍA EN SISTEMAS DE COMPUTACIÓN</text>
+</svg>
