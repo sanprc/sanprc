@@ -1,4 +1,4 @@
-<img src="banner.svg" alt="Hola, soy Sandra Piscoya, estudiante de Ingeniería en Sistemas de Computación" width="100%">
+<img src="banner-celeste.svg" alt="Hola, soy Sandra Piscoya, estudiante de Ingeniería en Sistemas de Computación" width="100%">
 
 <p align="center">
 Me gusta construir aplicaciones de principio a fin: desde la base de datos y el código hasta la pantalla que usa la gente 🩵<br>

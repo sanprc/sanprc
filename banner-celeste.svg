@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8f6ff"/>
+      <stop offset="1" stop-color="#d4eeff"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="1200" height="320" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+
+    <!-- nubes suaves -->
+    <g fill="#ffffff" opacity="0.85">
+      <ellipse cx="150" cy="70" rx="70" ry="22"/><ellipse cx="195" cy="58" rx="45" ry="24"/>
+      <ellipse cx="1030" cy="60" rx="80" ry="22"/><ellipse cx="985" cy="48" rx="48" ry="24"/>
+    </g>
+
+    <!-- destellos -->
+    <g fill="#7cc8f0">
+      <path d="M300 110 l4 11 l11 4 l-11 4 l-4 11 l-4 -11 l-11 -4 l11 -4z"/>
+      <path d="M915 140 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3z"/>
+    </g>
+
+    <!-- olas -->
+    <path d="M0 262 C150 232 300 292 450 262 C600 232 750 292 900 262 C1050 232 1150 282 1200 266 L1200 320 L0 320Z" fill="#a9dcf7" opacity="0.8"/>
+    <path d="M0 286 C160 262 320 306 480 286 C640 266 800 308 960 288 C1080 274 1150 300 1200 292 L1200 320 L0 320Z" fill="#6fc1ec" opacity="0.75"/>
+    <path d="M0 304 C200 292 400 318 600 304 C800 292 1000 316 1200 306 L1200 320 L0 320Z" fill="#3fa6dd" opacity="0.7"/>
+  </g>
+
+  <text x="600" y="96" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" letter-spacing="4" fill="#3fa6dd">HOLA, SOY</text>
+  <text x="600" y="164" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-weight="700" fill="#14476b">Sandra Piscoya</text>
+  <text x="600" y="208" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#2b6488">Estudiante de Ingeniería en Sistemas de Computación</text>
+  <text x="600" y="243" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#4f88aa">Universidad Fidélitas  ·  Costa Rica</text>
+</svg>
